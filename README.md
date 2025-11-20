@@ -7,7 +7,7 @@
 💭 Currently learning about REST APIs and Token Authentication<br/>
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NqobileHlongwane&hide_progress=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NqobileHlongwane&hide_progress=true&theme=radical)
 
 ## 🚀 Tech Stack
 
